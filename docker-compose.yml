@@ -1,0 +1,12 @@
+
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      # Example environment variable
+      FLASK_ENV: production
+    # If you need volumes for live code reloading in dev:
+    # volumes:
+    #   - .:/app
